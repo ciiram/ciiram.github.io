@@ -35,7 +35,7 @@ jsonschema==4.17.3
 jupyter-client==8.2.0
 jupyter-core==5.3.0
 jupyter-events==0.6.3
-jupyter-server==2.6.0
+jupyter-server==2.20.0
 jupyter-server-terminals==0.4.4
 jupyterlab-pygments==0.2.2
 kiwisolver==1.4.4
